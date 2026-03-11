@@ -1,0 +1,358 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+img {
+  display: block;
+}
+
+.container {
+  width: 1246px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+.site-header {
+  padding-block: 56px 80px;
+}
+
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-list {
+  display: flex;
+  column-gap: 40px;
+  margin-block: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.navbar-link {
+  color: #1f153480;
+  text-decoration-line: none;
+}
+
+.hero {
+  padding-block: 106px 190px;
+  background-image: url("illustration.png");
+  background-repeat: no-repeat;
+  background-position: calc(50% + 230px);
+  background-size: 500px 100%;
+}
+
+.hero-wrapper {
+  width: 445px;
+}
+
+.hero-link{
+  border-radius: 20px;
+  border: 2px solid #458ff6;
+  padding: 10px 20px;
+  text-decoration-line: none;
+  color: #458ff6;
+}
+
+.service {
+  padding-block: 100px;
+}
+
+.service-wrapper {
+  width: 952px;
+  margin-inline: auto;
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+.service-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 37px;
+  list-style-type: none;
+  margin-block: 0 68px;
+  padding-left: 0;
+}
+
+.service-item {
+  width: 350px;
+  padding-block: 54px 47px;
+  padding-inline: 39px 45px;
+  background-color: #fff;
+  border-radius: 20px;
+}
+
+.service-link {
+  display: block;
+  width: 200px;
+  margin-inline: auto;
+  padding-block: 10px;
+  color: #458ff6;
+  border: 1px solid #458ff6;
+  border-radius: 55px;
+  text-align: center;
+  text-decoration-line: none;
+}
+
+.sdiv1{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 180px;
+}
+
+.img9{
+  width: 730px;
+  height: 477px;
+  padding-right: 137px;
+}
+
+.vider{
+  width:  481px;
+  height: 30px;
+}
+
+.chiziqcha{
+  display: block;
+  background-color: #696969;
+   width: 60px;
+   height: 3px;
+}
+
+.and{
+  width: 450px;
+  height: 60px;
+}
+
+.more{
+  display: block;
+  width: 200px;
+  padding-block: 10px;
+  color: #458ff6;
+  border: 1px solid #458ff6;
+  border-radius: 55px;
+  text-align: center;
+  text-decoration-line: none;
+}
+
+.sdiv2{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.apps{
+  display: inline-block;
+  width: 150px;
+  height: 45px;
+}
+
+.chiziqcha2{
+  display: block;
+  background-color: #696969;
+   width: 45px;
+   height: 3px;  
+}
+
+.apps{
+  width: 200px;
+}
+
+.and2{
+  width: 450px;
+}
+
+.more{
+  display: block;
+  width: 200px;
+  padding-block: 10px;
+  color: #458ff6;
+  border: 1px solid #458ff6;
+  border-radius: 55px;
+  text-align: center;
+  text-decoration-line: none;
+}
+
+.artikl{
+  padding-bottom: 30px;
+}
+
+.tch{
+  padding-bottom: 30px;
+}
+
+.turlar{
+  margin: auto;
+  width: 250px;
+  height: 50px;
+}
+
+.chiziqcha3{
+  background-color: #696969;
+  width: 100px;
+  height: 3px;
+  margin: auto;
+}
+
+.turlari3hil{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hil1{
+  display: inline-block;
+  width: 290px;
+}
+
+.tanometr{
+  width: 270px;
+  padding-bottom: 20px;
+  border-radius: 20px;
+}
+
+.tahlil{
+  width: 280px;
+  padding-bottom: 30px;
+}
+
+.read{
+   display: block;
+  width: 200px;
+  padding-block: 10px;
+  color: #458ff6;
+  text-decoration-line: none;
+}
+
+.hli2{
+  display: inline-block;
+  width: 290px;
+  border-radius: 20px;
+}
+
+.mikraskop{
+  width: 270px;
+  padding-bottom: 20px;
+  border-radius: 20px;
+}
+
+.herbal{
+  width: 130px;
+}
+
+.tahlil2{
+  width: 280px;
+  padding-bottom: 30px;
+}
+
+.read2{
+  display: block;
+  width: 200px;
+  padding-block: 10px;
+  color: #458ff6;
+  text-decoration-line: none;
+}
+
+.hli3{
+  display: inline-block;
+  width: 290px;
+  border-radius: 20px;
+}
+
+.maska{
+  width: 270px;
+  padding-bottom: 20px;
+  border-radius: 20px;
+}
+
+.care{
+  width: 190px;
+  height: 30px;
+}
+
+.tahlil3{
+  width: 280px;
+  padding-bottom: 30px;
+}
+
+.read3{
+  display: block;
+  width: 200px;
+  padding-block: 10px;
+  color: #458ff6;
+  text-decoration-line: none;
+}
+
+.hil2{
+  display: inline-block;
+}
+
+.hil4{
+  display: block;
+  width: 290px;
+}
+
+.maska{
+  display: block;
+}
+
+.herbal4{
+  display: block;
+}
+
+.tahlil4{
+  display: block;
+  width: 300px;
+}
+
+.read4{
+  display: block;
+  width: 200px;
+  padding-block: 10px;
+  color: #458ff6;
+  text-decoration-line: none;
+}
+
+.pro2{
+  display: flex;
+  column-gap: 40px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.father{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero1{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ok{
+  width: 290px;
+  margin-right: 100px;
+}
+
+.no{
+  margin-right: 100px;
+  width: 290px;
+}
+
+.yes{
+  width: 290px;
+}
+
+.bldm{
+  padding-block: 30px;
+}
